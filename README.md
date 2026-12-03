@@ -92,3 +92,14 @@
 - **Développeur Full-Stack** — SaaS de gestion touristique, en équipe · _Full-Stack Developer — tourism management SaaS, in a team_
 - **Stage, Holding Bourjon** (2024) — interfaces Next.js, plateforme de mentorat et chatbot, programme TechSeed · _Internship — Next.js interfaces, mentoring platform and chatbot_
 - **Licence en Génie Logiciel**, IFRI — Université d'Abomey-Calavi (2022 – 2025) · _Bachelor's degree in Software Engineering_
+
+---
+
+<p align="center">
+  🇫🇷 Merci de votre visite ! N'hésitez pas à explorer mes dépôts ou à me contacter. <br />
+  🇬🇧 Thanks for visiting! Feel free to explore my repositories or to contact me.
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2563eb,100:0f172a&section=footer" alt="" width="100%" />
+</p>

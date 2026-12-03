@@ -86,3 +86,9 @@
 <!--END_SECTION:waka-->
 
 <sub>🇫🇷 Mis à jour chaque jour avec WakaTime. · 🇬🇧 Updated every day with WakaTime.</sub>
+
+## 🎓 Parcours · Background
+
+- **Développeur Full-Stack** — SaaS de gestion touristique, en équipe · _Full-Stack Developer — tourism management SaaS, in a team_
+- **Stage, Holding Bourjon** (2024) — interfaces Next.js, plateforme de mentorat et chatbot, programme TechSeed · _Internship — Next.js interfaces, mentoring platform and chatbot_
+- **Licence en Génie Logiciel**, IFRI — Université d'Abomey-Calavi (2022 – 2025) · _Bachelor's degree in Software Engineering_

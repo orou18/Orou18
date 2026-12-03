@@ -18,3 +18,12 @@
 🇫🇷 Développeur Full-Stack diplômé en Génie Logiciel (IFRI, Bénin). Je conçois et je fais évoluer des applications web complètes, de la base de données à l'interface. Je travaille avec méthode : une issue, une branche, des petits commits clairs, des tests et une revue avant chaque mise en production.
 
 🇬🇧 Full-Stack developer with a degree in Software Engineering (IFRI, Benin). I build and improve complete web applications, from the database to the user interface. I work step by step: one issue, one branch, small clear commits, tests and a review before each release.
+
+## 🔭 En ce moment · Right now
+
+| 🇫🇷 | 🇬🇧 |
+| --- | --- |
+| Je développe un **SaaS de gestion touristique** en équipe : itinéraires, devis, facturation, paiements et espace voyageur. | I build a **tourism management SaaS** with a team: trips, quotes, invoices, payments and a traveller space. |
+| Je mène un **sprint sécurité** basé sur l'OWASP Top 10 : contrôle d'accès, dépendances, validation des entrées. | I lead a **security sprint** based on the OWASP Top 10: access control, dependencies, input validation. |
+| Je migre l'application vers **Next.js 15 et React 19**, avec des tests automatisés (Jest, Playwright) et une CI GitHub Actions. | I upgrade the app to **Next.js 15 and React 19**, with automated tests (Jest, Playwright) and GitHub Actions CI. |
+| J'approfondis l'architecture logicielle et la qualité du code. | I am learning more about software architecture and code quality. |

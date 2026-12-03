@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://awaportfolio.com"><img src="https://img.shields.io/badge/Portfolio-awaportfolio.com-2563eb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-awa-pearl.vercel.app"><img src="https://img.shields.io/badge/Portfolio-awaportfolio.com-2563eb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/leonce-orou-awa-481801276"><img src="https://img.shields.io/badge/LinkedIn-Leonce%20OROU%20AWA-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:orouleonce@gmail.com"><img src="https://img.shields.io/badge/Email-orouleonce%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Bénin-Abomey--Calavi-008751?style=flat-square" alt="Abomey-Calavi, Bénin" />

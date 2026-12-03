@@ -12,3 +12,9 @@
   <a href="mailto:orouleonce@gmail.com"><img src="https://img.shields.io/badge/Email-orouleonce%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Bénin-Abomey--Calavi-008751?style=flat-square" alt="Abomey-Calavi, Bénin" />
 </p>
+
+## 👋 À propos · About
+
+🇫🇷 Développeur Full-Stack diplômé en Génie Logiciel (IFRI, Bénin). Je conçois et je fais évoluer des applications web complètes, de la base de données à l'interface. Je travaille avec méthode : une issue, une branche, des petits commits clairs, des tests et une revue avant chaque mise en production.
+
+🇬🇧 Full-Stack developer with a degree in Software Engineering (IFRI, Benin). I build and improve complete web applications, from the database to the user interface. I work step by step: one issue, one branch, small clear commits, tests and a review before each release.

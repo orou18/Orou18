@@ -27,3 +27,29 @@
 | Je mène un **sprint sécurité** basé sur l'OWASP Top 10 : contrôle d'accès, dépendances, validation des entrées. | I lead a **security sprint** based on the OWASP Top 10: access control, dependencies, input validation. |
 | Je migre l'application vers **Next.js 15 et React 19**, avec des tests automatisés (Jest, Playwright) et une CI GitHub Actions. | I upgrade the app to **Next.js 15 and React 19**, with automated tests (Jest, Playwright) and GitHub Actions CI. |
 | J'approfondis l'architecture logicielle et la qualité du code. | I am learning more about software architecture and code quality. |
+
+## 🛠️ Technologies · Tech stack
+
+**Web & API**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML, CSS" />
+</p>
+
+**Données · Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,redis,firebase&theme=dark" alt="Prisma, PostgreSQL, MySQL, Redis, Firebase" />
+</p>
+
+**Autres langages · Other languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,python,java&theme=dark" alt="PHP, Laravel, Flutter, Dart, Python, Java" />
+</p>
+
+**Outils · Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jest,vscode,linux,figma&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Jest, VS Code, Linux, Figma" />
+</p>

@@ -1,112 +1,105 @@
-# Hi there 👋
-# Leonce OROU AWA - Développeur Web Junior
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0f172a,100:2563eb&text=Leonce%20OROU%20AWA&fontColor=ffffff&fontSize=44&fontAlignY=34&desc=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20Full-Stack%20Developer&descAlignY=56&descSize=18" alt="Leonce OROU AWA — Développeur Full-Stack" width="100%" />
+</p>
 
-Bienvenue sur mon profil GitHub ! Je suis **Leonce OROU AWA**, un développeur web junior passionné par la création de solutions web et mobiles intuitives et performantes. Actuellement en fin de Licence en Génie Logiciel à l'IFRI-Calavi, je suis constamment en quête de nouveaux défis techniques et d'opportunités de collaboration.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=Next.js+%C2%B7+TypeScript+%C2%B7+tRPC+%C2%B7+Prisma+%C2%B7+PostgreSQL;Applications+web+s%C3%BBres%2C+test%C3%A9es+et+maintenables;Secure%2C+tested+and+maintainable+web+apps" alt="Next.js · TypeScript · tRPC · Prisma · PostgreSQL" />
+</p>
 
----
+<p align="center">
+  <a href="https://awaportfolio.com"><img src="https://img.shields.io/badge/Portfolio-awaportfolio.com-2563eb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/leonce-orou-awa-481801276"><img src="https://img.shields.io/badge/LinkedIn-Leonce%20OROU%20AWA-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:orouleonce@gmail.com"><img src="https://img.shields.io/badge/Email-orouleonce%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Bénin-Abomey--Calavi-008751?style=flat-square" alt="Abomey-Calavi, Bénin" />
+</p>
 
-## 🚀 À Propos de Moi
+## 👋 À propos · About
 
-Je suis un jeune développeur en fin de formation, motivé à appliquer mes compétences et à évoluer dans le monde de l'entreprise. Ma démarche de développement est toujours structurée par une réflexion préalable : cahier des charges, modélisation, et logique métier claire. Rigoureux, autonome et curieux, j'aime apprendre et relever des défis pour créer des applications utiles et accessibles.
+🇫🇷 Développeur Full-Stack diplômé en Génie Logiciel (IFRI, Bénin). Je conçois et je fais évoluer des applications web complètes, de la base de données à l'interface. Je travaille avec méthode : une issue, une branche, des petits commits clairs, des tests et une revue avant chaque mise en production.
 
----
+🇬🇧 Full-Stack developer with a degree in Software Engineering (IFRI, Benin). I build and improve complete web applications, from the database to the user interface. I work step by step: one issue, one branch, small clear commits, tests and a review before each release.
 
-## 📊 Mes Statistiques GitHub
+## 🔭 En ce moment · Right now
 
-[![Votre profil GitHub Stats](https://github-readme-stats.vercel.app/api?username=Orou18&show_icons=true&theme=radical&include_all_commits=true&count_private=true)](https://github.com/Orou18)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Orou18&layout=compact&theme=radical)](https://github.com/Orou18)
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Orou18&theme=radical)](https://git.io/streak-stats)
+| 🇫🇷 | 🇬🇧 |
+| --- | --- |
+| Je développe un **SaaS de gestion touristique** en équipe : itinéraires, devis, facturation, paiements et espace voyageur. | I build a **tourism management SaaS** with a team: trips, quotes, invoices, payments and a traveller space. |
+| Je mène un **sprint sécurité** basé sur l'OWASP Top 10 : contrôle d'accès, dépendances, validation des entrées. | I lead a **security sprint** based on the OWASP Top 10: access control, dependencies, input validation. |
+| Je migre l'application vers **Next.js 15 et React 19**, avec des tests automatisés (Jest, Playwright) et une CI GitHub Actions. | I upgrade the app to **Next.js 15 and React 19**, with automated tests (Jest, Playwright) and GitHub Actions CI. |
+| J'approfondis l'architecture logicielle et la qualité du code. | I am learning more about software architecture and code quality. |
 
----
+## 🛠️ Technologies · Tech stack
 
-## 📈 Mon Activité de Codage (Wakatime)
+**Web & API**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,html,css&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML, CSS" />
+</p>
 
-[![wakatime](https://wakatime.com/badge/user/adc73252-e643-4926-9070-250132f06eef/project/8955825f-9042-4c24-9f82-57c33547ed6c.svg)](https://wakatime.com/badge/user/adc73252-e643-4926-9070-250132f06eef/project/8955825f-9042-4c24-9f82-57c33547ed6c)
+**Données · Data**
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,redis,firebase&theme=dark" alt="Prisma, PostgreSQL, MySQL, Redis, Firebase" />
+</p>
 
-## 🛠️ Compétences Techniques
+**Autres langages · Other languages**
 
-Voici un aperçu de mes compétences et des technologies avec lesquelles j'aime travailler :
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,python,java&theme=dark" alt="PHP, Laravel, Flutter, Dart, Python, Java" />
+</p>
 
-* **Langages de Programmation :**
-    * HTML/CSS ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-    * JavaScript ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) (Intermédiaire)  
-    * React.js ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) (Intermédiaire)  
-    * Flutter ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) (Intermédiaire)  
-    * Java - NetBeans ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Apache NetBeans](https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=for-the-badge&logo=Apache-NetBeans&logoColor=white) (Intermédiaire)  
-    * Python ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) (Débutant - avec Django/Flask)  
-    * C/C++ ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) (pour des projets académiques)
+**Outils · Tools**
 
-* **Frameworks & Librairies :**
-    * Laravel ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) (Intermédiaire)  
-    * Next.js ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) (Intermédiaire)  
-    * Tailwind CSS ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) (Débutant)  
-    * Django ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) (Débutant)  
-    * Flask ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) (Débutant)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jest,vscode,linux,figma&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Jest, VS Code, Linux, Figma" />
+</p>
 
-* **Bases de Données :**
-    * Oracle ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) (avec SQL Developer)  
-    * SQL (avec MySQL ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white))  
-    * **Prisma (ORM)** ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)  
-    * Firebase ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) (pour développement mobile Flutter)
+## 💡 Projets · Projects
 
-* **Outils & Autres :**
-    * Conception et modélisation ![UML](https://img.shields.io/badge/UML-16202C?style=for-the-badge&logo=uml&logoColor=white)  
-    * Canva ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white) (pour le design d'interfaces)  
-    * Systèmes d'exploitation : Windows ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white), Ubuntu-Linux ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  
-    * Gestion de version : Git ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) / GitHub ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+| Projet · Project | 🇫🇷 Description | 🇬🇧 Description | Stack |
+| --- | --- | --- | --- |
+| **SaaS tourisme** _(privé · private)_ | Plateforme pour agences de voyage : projets, itinéraires, documents, paiements en ligne. | Platform for travel agencies: projects, trips, documents, online payments. | Next.js · tRPC · Prisma · PostgreSQL |
+| **KazaFlow** _(privé · private)_ | Gestion de biens immobiliers : tâches, séjours et alertes. PWA bilingue et accessible (WCAG 2.2 AA). | Property management: tasks, stays and alerts. Bilingual and accessible PWA (WCAG 2.2 AA). | Next.js · TypeScript · PWA |
+| [**CivAlert**](https://github.com/orou18/CivAlert_App) | Signalement des problèmes en zone rurale : routes, ponts et autres biens publics. | Report problems in rural areas: roads, bridges and other public goods. | TypeScript |
+| [**AI4CKD**](https://github.com/orou18/AIC4KD_App) | Suivi des maladies rénales chroniques, entre médecin traitant, spécialiste et IA (hackathon). | Follow-up of chronic kidney disease between doctors, specialists and AI (hackathon). | TypeScript |
 
----
+## 📊 Activité · Activity
 
-## 💡 Projets
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg" />
+    <img src="profile-3d-contrib/profile-season.svg" alt="Contributions GitHub en 3D · 3D GitHub contributions" width="100%" />
+  </picture>
+</p>
 
-Voici quelques-uns des projets sur lesquels j'ai travaillé :
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=orou18&theme=github-dark-blue&hide_border=true&locale=fr" />
+    <img src="https://streak-stats.demolab.com/?user=orou18&theme=default&hide_border=true&locale=fr" alt="Série de contributions · Contribution streak" />
+  </picture>
+</p>
 
-### Expériences Professionnelles & Collaboratives
+### ⏱️ Temps de code cette semaine · Coding time this week
 
-* **Holding Bourjon (Août - Sept. 2024) :**
-    * Réalisation d'interfaces graphiques (plateforme de mentorat, ChatBot avec Next.js et JavaScript).
-    * Participation au programme TechSeed (immersion en entreprise).
-* **Projets IFRI-Calavi (Décembre 2023 - Juillet 2024) :**
-    * Gestion de bases de données (Oracle, SQL) pour des projets de bibliothèque et de gestion d'emploi du temps dynamique (Django).
-    * Conception d'interfaces utilisateur intuitives en Java et C++.
-    * Application de gestion de notes d'élèves en C.
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
-### Projets Personnels
+<sub>🇫🇷 Mis à jour chaque jour avec WakaTime. · 🇬🇧 Updated every day with WakaTime.</sub>
 
-* **Application Mobile de Réservation (Février 2025) :** Conception d'une application mobile de réservation de tickets de bus.
-* **Gestion des Emplois du Temps (Avril 2024) :** Création de maquette et réalisation d'interface utilisateur intuitive pour la gestion des emplois du temps dans une école avec connexion à une base de données SQL.
-* **Portfolio Professionnel (2023 - À nos jours) :** Conception de ce portfolio présentant mes compétences et projets.
-* **Plateforme de Gestion de Patients (Mars 2025) :** Conception d'une plateforme pour patients atteints de maladies chroniques.
+## 🎓 Parcours · Background
 
----
-
-## 🎓 Formation Académique
-
-* **Licence en Génie Logiciel** (2022 - 2025)
-    * Institut de Formation et de Recherche en Informatique (IFRI-Calavi, Bénin)
-    * Licence 3 (2024 - 2025)
-    * Licence 2 (2023 - 2024)
-    * Licence 1 (2022 - 2023)
-* **Baccalauréat BAC C** (2021)
-    * CEG1 GOLO-DJIGBE
-* **Brevet d'Étude de Premier Cycle (BEPC)** (2018)
-* **Certificat d'Étude Primaire (CEP)** (2014)
-    * EPP-FINAGNON
+- **Développeur Full-Stack** — SaaS de gestion touristique, en équipe · _Full-Stack Developer — tourism management SaaS, in a team_
+- **Stage, Holding Bourjon** (2024) — interfaces Next.js, plateforme de mentorat et chatbot, programme TechSeed · _Internship — Next.js interfaces, mentoring platform and chatbot_
+- **Licence en Génie Logiciel**, IFRI — Université d'Abomey-Calavi (2022 – 2025) · _Bachelor's degree in Software Engineering_
 
 ---
 
-## 🌐 Connectons-nous
+<p align="center">
+  🇫🇷 Merci de votre visite ! N'hésitez pas à explorer mes dépôts ou à me contacter. <br />
+  🇬🇧 Thanks for visiting! Feel free to explore my repositories or to contact me.
+</p>
 
-* **Email :** orouleonce@gmail.com
-* **Téléphone :** +229 0159000180 / 0155449773
-* **GitHub :** [Orou18](https://github.com/Orou18)
-* **Portfolio :** [awaportfolio.com](https://portfolio-achi8uuk1-orouleonce-gmailcoms-projects.vercel.app/)
-* **LinkedIn :** [Leonce OROU AWA](https://www.linkedin.com/in/leonce-orou-awa-481801276?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-* **Localisation :** Abomey-Calavi, Bénin (Golo-Djigbe)
-
----
-
-N'hésitez pas à explorer mes dépôts et à me contacter pour toute opportunité ou collaboration !
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2563eb,100:0f172a&section=footer" alt="" width="100%" />
+</p>

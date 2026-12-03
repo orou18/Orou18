@@ -33,6 +33,10 @@ jobs:
 
       - uses: athul/waka-readme@master
         if: steps.key.outputs.ok == 'true'
+        # WakaTime calcule ses stats en différé : tant qu'elles ne sont pas
+        # prêtes, on garde le README tel quel sans marquer le run en échec.
+        continue-on-error: true
+        timeout-minutes: 10
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           SHOW_TITLE: true

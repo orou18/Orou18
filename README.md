@@ -53,3 +53,12 @@
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jest,vscode,linux,figma&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Jest, VS Code, Linux, Figma" />
 </p>
+
+## 💡 Projets · Projects
+
+| Projet · Project | 🇫🇷 Description | 🇬🇧 Description | Stack |
+| --- | --- | --- | --- |
+| **SaaS tourisme** _(privé · private)_ | Plateforme pour agences de voyage : projets, itinéraires, documents, paiements en ligne. | Platform for travel agencies: projects, trips, documents, online payments. | Next.js · tRPC · Prisma · PostgreSQL |
+| **KazaFlow** _(privé · private)_ | Gestion de biens immobiliers : tâches, séjours et alertes. PWA bilingue et accessible (WCAG 2.2 AA). | Property management: tasks, stays and alerts. Bilingual and accessible PWA (WCAG 2.2 AA). | Next.js · TypeScript · PWA |
+| [**CivAlert**](https://github.com/orou18/CivAlert_App) | Signalement des problèmes en zone rurale : routes, ponts et autres biens publics. | Report problems in rural areas: roads, bridges and other public goods. | TypeScript |
+| [**AI4CKD**](https://github.com/orou18/AIC4KD_App) | Suivi des maladies rénales chroniques, entre médecin traitant, spécialiste et IA (hackathon). | Follow-up of chronic kidney disease between doctors, specialists and AI (hackathon). | TypeScript |
